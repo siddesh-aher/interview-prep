@@ -1,6 +1,6 @@
-const CACHE='interview-os-v2';
+const CACHE='interview-os-v3';
 const ROOT=new URL('./',self.location.href).pathname;
-const FILES=['./','./index.html','./style.css?v=2','./app.js?v=2','./vault.js?v=2','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const FILES=['./','./index.html','./style.css?v=3','./app.js?v=3','./vault.js?v=3','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('interview-os-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||!u.pathname.startsWith(ROOT))return;
