@@ -1,3 +1,22 @@
+# Interview OS V4 — Investment Management Architecture
+This release upgrades the existing V3 app with an interactive training lab under Technical & projects. It retains existing routes, storage keys, encryption and merge behavior.
+
+## How to install
+1. On a trusted desktop, unlock your current Interview OS and export a private backup. Keep your passphrase and existing vault.json.
+2. Unzip the release. Copy the contents to the root of the existing GitHub Pages repo and preserve your existing encrypted vault.json. This ZIP contains only application source and synthetic training data; no personal story pack or vault.
+3. Wait for deployment, then reload online and unlock. Open Technical & projects → Interactive $1 billion SMA lab.
+4. Under Settings & data → Import JSON, import the separate investment architecture private JSON. It adds nine topics by ID and preserves your other topics, stories, notes and progress. It also works in unmodified V3 (text diagrams, answers and flashcards only).
+5. Create updated vault.json from your unlocked workspace and upload ONLY that encrypted file to your GitHub repo. Never publish the readable private JSON or your backups.
+6. On iPhone, reload online, unlock and check Technical. Use the Settings update check if needed. Do not clear site data.
+
+## What is included
+- Eight interactive modules: architecture, IBOR/trading/cash, ABOR/PBOR/custody, Security Master, duration/DV01, returns, five investigation cases, and PRISM-style curation.
+- Nine companion Technical entries in the separate JSON, including 39 follow-up questions and flashcards.
+- The lab is synthetic and independent of the vault; no real account data or actual proprietary interfaces.
+- The exact Wellington/MSIM configuration is unverified. This is interview training, not production documentation.
+
+## V3 documentation (retained for reference)
+
 # Interview OS V3 — personal interview workspace
 
 A mobile-first static interview practice app with three chapters:
